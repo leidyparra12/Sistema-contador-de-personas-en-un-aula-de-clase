@@ -1,0 +1,28 @@
+# Entorno virtual
+venv/
+.venv/
+
+# Archivos temporales de Python
+__pycache__/
+*.py[cod]
+
+# Bases de datos
+*.db
+*.sqlite3
+
+# Registros
+*.log
+reid_log.txt
+
+# Videos y capturas generadas
+videos_prueba/
+capturas_periodicas/
+captura_*.jpg
+seguimiento_*.jpg
+
+# Datos personales
+personas_guardadas.json
+
+# Archivos del sistema
+.DS_Store
+Thumbs.db
